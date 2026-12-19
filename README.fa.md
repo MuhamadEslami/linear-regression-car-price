@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# پیش‌بینی قیمت ماشین Linear Regression از صفر: 
+# پیاده‌سازی Linear Regression از صفر: پیش‌بینی قیمت ماشین
 
 [English](README.md)
 
